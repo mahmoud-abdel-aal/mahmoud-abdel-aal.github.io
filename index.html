@@ -1,10 +1,24 @@
-<title>Mahmoud Abdel-Aal Portfolio</title>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mahmoud Abdel-Aal · Performance Media Buyer (Meta, Snapchat, TikTok, Google) · GCC</title>
+<meta name="claude:search" content="A one-page performance marketing portfolio for a paid media buyer, laid out like a results ledger in teal and saffron. Visitors scroll through nine brand case studies with before and after figures, monthly ROAS bar charts and ad-platform screenshots, then reach contact links. Also called a media buyer resume site or case study page.">
+<meta name="description" content="Performance media buyer for e-commerce and lead-gen brands in Kuwait, Saudi Arabia, the UAE, Qatar and Egypt. Nine case studies with the ad-platform and store screenshots behind every number.">
+<meta property="og:title" content="Mahmoud Abdel-Aal · Performance Media Buyer">
+<meta property="og:description" content="$534K Meta revenue at 4.03x ROAS for one brand in 2026, and eight more GCC case studies with the screenshots behind every number.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mahmoud-abdel-aal.github.io/">
+<meta property="og:image" content="https://mahmoud-abdel-aal.github.io/me.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="me.jpg">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500;62..125,700;62..125,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
-/* Layout: a performance ledger — tall condensed numbers set against a quiet reading column; each brand is one chapter with a before→after strip, a monthly ROAS chart and the raw Ads Manager evidence. */
+/* Layout: a performance ledger · tall condensed numbers set against a quiet reading column; each brand is one chapter with a before→after strip, a monthly ROAS chart and the raw Ads Manager evidence. */
 :root{
   --paper:#F6F7F5;      /* cool off-white with a faint green bias */
   --sheet:#FFFFFF;
@@ -123,10 +137,52 @@ figcaption{font-size:13px;color:var(--muted);font-family:var(--mono)}
 footer{padding-block:40px 64px;display:grid;gap:10px;font-size:14px;color:var(--muted)}
 footer .contact{font-family:var(--display);font-stretch:85%;font-weight:700;font-size:26px;color:var(--ink)}
 .note{font-size:12.5px;color:var(--muted);max-width:80ch}
-@media (prefers-reduced-motion:no-preference){.board .big{transition:color .3s}}
+@media (prefers-reduced-motion:no-preference){.board .big{transition:color .3s}html{scroll-behavior:smooth}}
+/* Top bar */
+.topbar{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:saturate(1.4) blur(8px);-webkit-backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--rule);margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px)));padding-inline:max(16px,env(safe-area-inset-left,0px))}
+.topbar .in{max-width:1080px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;height:56px}
+.topbar .brand{font-family:var(--display);font-weight:800;font-stretch:80%;font-size:18px;letter-spacing:.02em;text-transform:uppercase;color:var(--ink);text-decoration:none}
+.topbar nav{display:flex;gap:4px 18px;flex-wrap:wrap;font-size:14px}
+.topbar nav a{color:var(--muted);text-decoration:none}
+.topbar nav a:hover{color:var(--ink)}
+@media (max-width:720px){.topbar nav a.opt{display:none}}
+/* Buttons */
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{display:inline-flex;align-items:center;gap:8px;font:500 14.5px/1 var(--body);padding:12px 18px;border:1px solid var(--ink);text-decoration:none;color:var(--ink);background:var(--sheet)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+:root[data-theme="dark"] .btn.primary{color:#0D1514}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn.primary{color:#0D1514}}
+.btn:hover{border-color:var(--accent)}
+.btn.primary:hover{filter:brightness(1.08)}
+/* About / experience / process */
+section.block{padding-block:48px;border-bottom:1px solid var(--rule);display:grid;grid-template-columns:220px minmax(0,1fr);gap:24px}
+section.block h2{font-size:clamp(26px,3.4vw,36px);font-weight:800;font-stretch:80%;text-transform:uppercase;margin-bottom:14px}
+section.block p{margin:0 0 12px;max-width:66ch}
+@media (max-width:760px){section.block{grid-template-columns:1fr}}
+.timeline{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:0;border-left:2px solid var(--rule)}
+.timeline li{position:relative;padding:0 0 22px 22px}
+.timeline li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--sheet);border:2px solid var(--accent)}
+.timeline .when{font-family:var(--mono);font-size:12.5px;color:var(--muted);letter-spacing:.04em}
+.timeline .what{font-weight:600;margin-top:2px}
+.timeline .detail{font-size:15px;color:var(--ink);max-width:62ch}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:8px;counter-reset:st}
+.steps div{background:var(--sheet);border:1px solid var(--rule);padding:16px;display:grid;gap:6px;align-content:start}
+.steps b{font-family:var(--display);font-weight:800;font-stretch:80%;font-size:20px;text-transform:uppercase}
+.steps b::before{counter-increment:st;content:"0" counter(st) " ";color:var(--accent)}
+.steps span{font-size:14.5px;color:var(--ink)}
+@media (max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}}
+.srcnote{font-size:13px;color:var(--muted);margin-top:4px}
+@media print{.topbar,.cta,.reach button{display:none}article.case{break-inside:avoid-page}body{background:#fff}}
 </style>
+</head>
+<body>
 
-<div class="wrap">
+<div class="topbar"><div class="in">
+  <a class="brand" href="#top">Mahmoud Abdel-Aal</a>
+  <nav aria-label="Sections"><a href="#work">Case studies</a><a class="opt" href="#about">About</a><a class="opt" href="#how">How I work</a><a href="#contact">Contact</a></nav>
+</div></div>
+<div class="wrap" id="top">
 
 <header class="hero">
   <div class="eyebrow">Portfolio · Performance Marketing · GCC E‑commerce</div>
@@ -134,21 +190,26 @@ footer .contact{font-family:var(--display);font-stretch:85%;font-weight:700;font
     <img class="me" src="me.jpg" alt="Mahmoud Abdel-Aal">
     <div>
       <h1>Mahmoud Abdel-Aal</h1>
-      <div class="role">Performance Media Buyer — Meta, Snapchat, TikTok &amp; Google</div>
+      <div class="role">Performance Media Buyer · Meta, Snapchat, TikTok &amp; Google</div>
       <div class="links"><a href="https://www.linkedin.com/in/mahmoud-abdel-aal-51a70a199" target="_blank" rel="noopener">LinkedIn</a><a href="https://wa.me/201091789198" target="_blank" rel="noopener">WhatsApp</a><span class="email num">mahmoudtaleb5200@gmail.com</span><span class="email num">+20 109 178 9198</span></div>
     </div>
   </div>
-  <p class="lede">I scale Shopify brands across Kuwait, the UAE, Qatar and Egypt with paid social. My work is structured testing, creative iteration and disciplined budget scaling, judged on revenue, ROAS and cost per order. Every figure below comes straight from the brands' Meta Ads Manager accounts, with the screenshots attached.</p>
+  <p class="lede">I run paid media for e‑commerce and lead‑generation brands in Kuwait, Saudi Arabia, the UAE, Qatar and Egypt. My work is structured creative testing, clean account structure and disciplined budget scaling, judged on revenue, ROAS and cost per order or lead. Every number below has the ad‑platform or store screenshot behind it.</p>
+  <div class="cta">
+    <a class="btn primary" href="https://wa.me/201091789198" target="_blank" rel="noopener">Message me on WhatsApp</a>
+    <a class="btn" href="mailto:mahmoudtaleb5200@gmail.com">Email me</a>
+    <a class="btn" href="https://www.linkedin.com/in/mahmoud-abdel-aal-51a70a199" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
   <div class="meta">
-    <span><b>Markets</b> Kuwait · UAE · Qatar · Egypt</span>
-    <span><b>Verticals</b> F&amp;B, chocolate, coffee, nuts</span>
-    <span><b>Stack</b> Shopify · Meta Pixel/CAPI · Snap &amp; TikTok Pixels · UTMs</span>
+    <span><b>Markets</b> Kuwait · Saudi Arabia · UAE · Qatar · Egypt</span>
+    <span><b>Verticals</b> Food &amp; desserts · chocolate · coffee · nuts · cosmetics · fashion · financial services</span>
+    <span><b>Stack</b> Shopify · WooCommerce · Zyda · Meta Pixel &amp; CAPI · Snap &amp; TikTok Pixels · GA4 · UTMs</span>
   </div>
   <div class="board">
     <div><span class="big num">$534K</span><span class="lbl">Meta‑attributed revenue for Mahashi Station in 2026, at 4.03x ROAS</span></div>
-    <div><span class="big num">9×</span><span class="lbl">Monthly spend scaled at Mahashi Station while ROAS rose from 2.75x to 4.46x</span></div>
+    <div><span class="big num">8.6×</span><span class="lbl">Monthly spend scaled at Mahashi Station (Jan → Jun 2026) while ROAS rose from 2.71x to 4.46x</span></div>
     <div><span class="big num">5.33x</span><span class="lbl">Peak monthly ROAS for Verona Choco (June 2025, 166.8K SAR revenue)</span></div>
-    <div><span class="big num">+143%</span><span class="lbl">ROAS lift at Caffeinco within the first nine weeks of taking over</span></div>
+    <div><span class="big num">+143%</span><span class="lbl">ROAS lift at Caffeinco in the first nine weeks after taking over (1.41x → 3.43x)</span></div>
   </div>
 </header>
 
@@ -161,7 +222,34 @@ footer .contact{font-family:var(--display);font-stretch:85%;font-weight:700;font
   </div>
 </section>
 
-<nav class="index" aria-label="Case studies">
+<section class="block" id="about">
+  <div class="eyebrow">About</div>
+  <div>
+    <h2>Media buyer who reports in store sales, not just ROAS</h2>
+    <p>I plan, launch and scale paid campaigns for GCC brands that sell through Shopify, WooCommerce, Zyda and WhatsApp. I build the account structure, write the testing plan, brief the creatives and own the monthly report, and I check ad‑platform numbers against what the store actually sold.</p>
+    <p>Since Ramadan 2024 I have run Meta, Snapchat, TikTok and Google for food, chocolate, coffee, cosmetics, fashion and investment brands, from SAR 287K Ramadan budgets across four platforms to new accounts with no history.</p>
+    <ol class="timeline">
+      <li><div class="when">2026</div><div class="what">Mahashi Station · Caffeinco · Al Nashmi · Mazag Al Molouk · Antep</div><div class="detail">Scaled Mahashi Station to $534K in Meta revenue at 4.03x, turned Caffeinco around from 1.41x to 3.43x, and ran Ramadan for Antep and Mazag Al Molouk.</div></li>
+      <li><div class="when">2025 – 2026</div><div class="what">Verona Choco · Ghaya Cosmetics · Scrubs &amp; More · World of Investment</div><div class="detail">Took Verona from 2.07x to 4.45x ROAS, ran website and WhatsApp accounts side by side for Ghaya, halved the cost of a conversation for Scrubs &amp; More, and generated 10K+ WhatsApp leads in Saudi Arabia.</div></li>
+      <li><div class="when">2024</div><div class="what">Antep · Ramadan across four platforms</div><div class="detail">Managed about SAR 287K in 30 days across Meta, TikTok, Snapchat and Google while store sales doubled to KWD 47K.</div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="block" id="how">
+  <div class="eyebrow">How I work</div>
+  <div>
+    <h2>A repeatable system, not one lucky campaign</h2>
+    <div class="steps">
+      <div><b>Audit</b><span>Pixel and CAPI health, past spend, which products and audiences actually sold.</span></div>
+      <div><b>Structure</b><span>Separate testing (ABO) from scaling (CBO), one market and one goal per campaign.</span></div>
+      <div><b>Test</b><span>Monthly creative batches: UGC, influencers, studio shots and offers, judged on cost per order.</span></div>
+      <div><b>Scale &amp; report</b><span>Budget moves into proven winners; monthly reports reconcile ads with store sales.</span></div>
+    </div>
+  </div>
+</section>
+
+<nav class="index" id="work" aria-label="Case studies">
   <div class="eyebrow">Case studies</div>
   <ol>
     <li><a href="#mahashi"><span class="k num">4.03x</span><span class="n">Mahashi Station</span><span class="s">Kuwait · 2026</span></a></li>
@@ -186,10 +274,10 @@ footer .contact{font-family:var(--display);font-stretch:85%;font-weight:700;font
       <div class="tags"><span>Kuwait</span><span>Food delivery · Shopify</span><span>Meta Ads</span><span>Jan – Nov 2026</span><span>USD</span></div>
     </div>
   </div>
-  <p class="headline">Scaled monthly spend <em>9×</em> and grew ROAS at the same time, reaching <em>$534K</em> in attributed revenue in ten months.</p>
+  <p class="headline">Scaled monthly spend <em>8.6×</em> and grew ROAS at the same time, reaching <em>$534K</em> in attributed revenue in ten months.</p>
   <div class="ba">
-    <div class="kpi"><span class="kname">Monthly spend</span><div class="row"><span class="from num">$2.7K</span><span class="arrow">→</span><span class="to num">$24.3K</span></div><span class="delta">Jan → Jun 2026 · 9.1×</span></div>
-    <div class="kpi"><span class="kname">Monthly ROAS</span><div class="row"><span class="from num">2.75x</span><span class="arrow">→</span><span class="to num">5.11x</span></div><span class="delta">Jan → Oct 2026 · +86%</span></div>
+    <div class="kpi"><span class="kname">Monthly spend</span><div class="row"><span class="from num">$2.8K</span><span class="arrow">→</span><span class="to num">$24.3K</span></div><span class="delta">Jan → Jun 2026 · 8.6×</span></div>
+    <div class="kpi"><span class="kname">Monthly ROAS</span><div class="row"><span class="from num">2.71x</span><span class="arrow">→</span><span class="to num">5.11x</span></div><span class="delta">Jan → Oct 2026 · +89%</span></div>
     <div class="kpi"><span class="kname">Orders in peak month</span><div class="row"><span class="to num">1,018</span></div><span class="delta">June 2026 · $108.3K revenue</span></div>
   </div>
   <div class="cols">
@@ -204,11 +292,11 @@ footer .contact{font-family:var(--display);font-stretch:85%;font-weight:700;font
       <li class="num">$132.6K spend → $534.5K revenue</li>
       <li class="num">4.03x blended ROAS · 5,957 purchases</li>
       <li class="num">Studio‑creative campaign hit 6.90x ROAS in October</li>
-      <li class="num">ROAS held above 4x in 6 of the last 8 months</li>
+      <li class="num">ROAS at or above 4x in 6 of 8 months, March to October</li>
     </ul></div>
   </div>
   <div class="chart">
-    <div class="cap"><b>Monthly ROAS, 2026</b><span>Bar labels show monthly spend · Meta Ads Manager</span></div>
+    <div class="cap"><b>Monthly ROAS, Jan – Nov 2026</b><span>Bar labels show monthly spend · Meta Ads Manager</span></div>
     <div class="scroll" id="chart-mahashi"></div>
   </div>
   <div class="evidence">
@@ -218,9 +306,9 @@ footer .contact{font-family:var(--display);font-stretch:85%;font-weight:700;font
   </div>
   <div class="eyebrow" style="margin-top:8px">Store sales, 2026 (KWD)</div>
   <div class="ba">
-    <div class="kpi"><span class="kname">Total sales, Jan – Oct 2026</span><div class="row"><span class="to num">KWD 269.6K</span></div><span class="delta">Ordering system Jan–Jul + Shopify Aug–Oct</span></div>
+    <div class="kpi"><span class="kname">Total sales, Jan – Oct 2026</span><div class="row"><span class="to num">KWD 269.6K</span></div><span class="delta">Ordering system Jan–Jul (gross) + Shopify Aug–Oct</span></div>
     <div class="kpi"><span class="kname">Jan – Jul 2026</span><div class="row"><span class="to num">8,884</span></div><span class="delta">Invoices · KWD 196.7K</span></div>
-    <div class="kpi"><span class="kname">Store sales ÷ ad spend</span><div class="row"><span class="to num">≈4.6x</span></div><span class="delta">Meta + Snapchat + TikTok ≈ KWD 59.1K</span></div>
+    <div class="kpi"><span class="kname">Aug – Oct 2026 (Shopify)</span><div class="row"><span class="to num">KWD 72.9K</span></div><span class="delta">After the move to Shopify in August</span></div>
   </div>
   <div class="evidence">
     <figure><img src="mahashi_dashboard.png" alt="Sales dashboard for Mahashi Station, 1 January to 31 July 2026: 8,884 invoices, KWD 196,738.4 total" loading="lazy"><figcaption>Ordering system · 1 Jan – 31 Jul 2026 · KWD 196,738</figcaption></figure>
@@ -228,8 +316,8 @@ footer .contact{font-family:var(--display);font-stretch:85%;font-weight:700;font
   </div>
   <div class="eyebrow" style="margin-top:8px">Snapchat Ads</div>
   <div class="ba">
-    <div class="kpi"><span class="kname">Snapchat spend, 2026</span><div class="row"><span class="to num">$39.8K</span></div><span class="delta">Two ad accounts · Kuwait</span></div>
-    <div class="kpi"><span class="kname">Cost per purchase</span><div class="row"><span class="to num">$9.71</span></div><span class="delta">604 purchases · 11 Aug – 5 Nov 2026</span></div>
+    <div class="kpi"><span class="kname">Snapchat purchases</span><div class="row"><span class="to num">604</span></div><span class="delta">$5.9K spend · 11 Aug – 5 Nov 2026</span></div>
+    <div class="kpi"><span class="kname">Cost per purchase</span><div class="row"><span class="to num">$9.71</span></div><span class="delta">Catalog campaign at $8.26</span></div>
     <div class="kpi"><span class="kname">Click rate</span><div class="row"><span class="to num">3.08%</span></div><span class="delta">65.5K clicks on 2.1M impressions</span></div>
   </div>
   <div class="evidence one">
@@ -274,7 +362,7 @@ footer .contact{font-family:var(--display);font-stretch:85%;font-weight:700;font
       <li class="num">110.2K SAR spend → 490.4K SAR revenue</li>
       <li class="num">4.45x ROAS · 2,323 purchases</li>
       <li class="num">June 2025: 5.33x ROAS, 166.8K SAR in one month</li>
-      <li class="num">Best single ad set: 7.29x ROAS</li>
+      <li class="num">Best campaign: 7.29x ROAS</li>
     </ul></div>
   </div>
   <div class="chart">
@@ -288,9 +376,9 @@ footer .contact{font-family:var(--display);font-stretch:85%;font-weight:700;font
   </div>
   <div class="eyebrow" style="margin-top:8px">2026 · New Shopify store (store sales, KWD)</div>
   <div class="ba">
-    <div class="kpi"><span class="kname">Store sales, Jan – Oct 2026</span><div class="row"><span class="to num">KWD 159.7K</span></div><span class="delta">6,205 orders on Shopify</span></div>
-    <div class="kpi"><span class="kname">Peak month</span><div class="row"><span class="to num">KWD 40.3K</span></div><span class="delta">May 2026 · 1,469 orders · +291% vs April</span></div>
-    <div class="kpi"><span class="kname">Store sales ÷ ad spend</span><div class="row"><span class="to num">≈3.1x</span></div><span class="delta">Meta + Snapchat + TikTok, Jan – Oct 2026</span></div>
+    <div class="kpi"><span class="kname">Store sales, Jan – Oct 2026</span><div class="row"><span class="to num">KWD 159.7K</span></div><span class="delta">New Shopify store</span></div>
+    <div class="kpi"><span class="kname">Peak month</span><div class="row"><span class="to num">KWD 40.3K</span></div><span class="delta">May 2026 · graduation season</span></div>
+    <div class="kpi"><span class="kname">May vs April</span><div class="row"><span class="to num">+291%</span></div><span class="delta">Store sales month on month</span></div>
   </div>
   <div class="evidence">
     <figure><img src="verona_shopify_ytd.png" alt="Shopify total sales over time for Verona, 1 January to 31 October 2026: KWD 159,663.684, peaking in May" loading="lazy"><figcaption>Shopify · 1 Jan – 31 Oct 2026 · KWD 159,663</figcaption></figure>
@@ -299,7 +387,7 @@ footer .contact{font-family:var(--display);font-stretch:85%;font-weight:700;font
   <div class="eyebrow" style="margin-top:8px">Snapchat Ads · 2026</div>
   <div class="ba">
     <div class="kpi"><span class="kname">Snapchat spend</span><div class="row"><span class="to num">$30.2K</span></div><span class="delta">12 Mar – 5 Nov 2026 · 23.5M impressions</span></div>
-    <div class="kpi"><span class="kname">Best campaign</span><div class="row"><span class="to num">$8.59</span></div><span class="delta">per purchase · raw‑photo carousel · 577 purchases</span></div>
+    <div class="kpi"><span class="kname">Best campaign</span><div class="row"><span class="to num">$7.82</span></div><span class="delta">per purchase · April winning ads · 157 purchases</span></div>
     <div class="kpi"><span class="kname">Graduation season</span><div class="row"><span class="to num">$10.21</span></div><span class="delta">per purchase · 234 purchases</span></div>
   </div>
   <div class="evidence one">
@@ -377,37 +465,38 @@ footer .contact{font-family:var(--display);font-stretch:85%;font-weight:700;font
     <div>
       <div class="eyebrow">Case study 04</div>
       <h2>Al Nashmi</h2>
-      <div class="tags"><span>Kuwait</span><span>Shopify</span><span>Meta Ads</span><span>2026</span><span>Account currency SAR</span></div>
+      <div class="tags"><span>Kuwait</span><span>Desserts · Shopify</span><span>Meta &amp; Snapchat</span><span>Aug – Dec 2026</span><span>Account currency SAR</span></div>
     </div>
   </div>
-  <p class="headline">Launched paid social from zero and reached a <em>3.14x</em> ROAS on sales campaigns in the first season.</p>
+  <p class="headline">Launched a new Kuwait ad account with no history and reached <em>3.14x</em> ROAS on sales campaigns in its first two months.</p>
   <div class="ba">
     <div class="kpi"><span class="kname">Sales‑campaign ROAS</span><div class="row"><span class="to num">3.14x</span></div><span class="delta">18.0K SAR → 56.5K SAR</span></div>
     <div class="kpi"><span class="kname">Purchases</span><div class="row"><span class="to num">382</span></div><span class="delta">47 SAR per order on sales campaigns</span></div>
     <div class="kpi"><span class="kname">Best test</span><div class="row"><span class="to num">3.60x</span></div><span class="delta">Design‑testing campaign</span></div>
   </div>
   <div class="cols">
-    <div><h3>Challenge</h3><p>A new account with no ad history, so no pixel data and no proven creatives to start from.</p></div>
+    <div><h3>Challenge</h3><p>A fresh Kuwait ad account opened in August 2026, with no ad history to learn from and no proven creatives.</p></div>
     <div><h3>Strategy</h3><ul>
       <li>Monthly creative batches (July, August) tested on ABO.</li>
       <li>A separate design‑testing campaign to find the strongest visuals.</li>
       <li>Winners consolidated into one scaling campaign.</li>
       <li>A messaging campaign tested as an extra channel.</li>
     </ul></div>
-    <div><h3>Results (2026)</h3><ul>
+    <div><h3>Results (Aug – Oct 2026)</h3><ul>
       <li class="num">July winners: 3.05x ROAS, 285 orders</li>
       <li class="num">Design testing: 3.60x ROAS</li>
       <li class="num">Blended 2.11x including the messaging test (no direct purchases)</li>
+      <li class="num">December 2026 so far: 3.06x ROAS, 88 purchases</li>
     </ul></div>
   </div>
   <div class="eyebrow" style="margin-top:8px">Shopify store sales (KWD)</div>
   <div class="ba two">
     <div class="kpi"><span class="kname">Store sales, Apr – Oct 2026</span><div class="row"><span class="to num">KWD 25.6K</span></div><span class="delta">From the store's first sales in April</span></div>
-    <div class="kpi"><span class="kname">Store sales ÷ ad spend</span><div class="row"><span class="to num">≈9.9x</span></div><span class="delta">Meta + Snapchat ≈ KWD 2.6K</span></div>
+    <div class="kpi"><span class="kname">Latest month</span><div class="row"><span class="to num">3.06x</span></div><span class="delta">1 – 9 Dec 2026 · 88 purchases</span></div>
   </div>
   <div class="evidence">
     <figure><img src="nashmi_shopify.png" alt="Shopify total sales over time for Al Nashmi, 1 January to 31 October 2026: KWD 25,558.202, with sales starting in April" loading="lazy"><figcaption>Shopify · 1 Jan – 31 Oct 2026 · KWD 25,558</figcaption></figure>
-    <figure><img src="nashmi_2026.jpg" alt="Ads Manager table, Al Nashmi, 1 Jan to 3 Nov 2026: 26,786.98 SAR spent, 56,501.73 SAR purchase value, 2.11 blended ROAS, 382 purchases" loading="lazy"><figcaption>1 Jan – 3 Nov 2026 · all campaigns</figcaption></figure>
+    <figure><img src="nashmi_2026.jpg" alt="Ads Manager table, Al Nashmi Kuwait account, to 3 Nov 2026: 26,786.98 SAR spent, 56,501.73 SAR purchase value, 2.11 blended ROAS, 382 purchases" loading="lazy"><figcaption>New Kuwait account · all campaigns to 3 Nov 2026</figcaption></figure>
   </div>
   <div class="eyebrow" style="margin-top:8px">Snapchat Ads</div>
   <div class="ba">
@@ -430,14 +519,14 @@ footer .contact{font-family:var(--display);font-stretch:85%;font-weight:700;font
       <div class="tags"><span>Kuwait</span><span>Kunafa &amp; baklava · Zyda ordering</span><span>Meta · Snapchat · TikTok · Google</span><span>2 ad accounts per platform</span></div>
     </div>
   </div>
-  <p class="headline">Ramadan 2026: store sales up <em>761%</em> on the month before, and <em>6% higher</em> than Ramadan 2025 on 35% less Meta spend.</p>
+  <p class="headline">Ramadan 2026: store sales up <em>761%</em> on the month before, and <em>13% higher</em> than the same dates in 2025.</p>
   <div class="ba">
     <div class="kpi"><span class="kname">Store sales (Zyda), Ramadan 2026</span><div class="row"><span class="from num">KWD 1.3K</span><span class="arrow">→</span><span class="to num">KWD 10.8K</span></div><span class="delta">Month before vs Ramadan · +761%</span></div>
     <div class="kpi"><span class="kname">Orders</span><div class="row"><span class="from num">136</span><span class="arrow">→</span><span class="to num">1,176</span></div><span class="delta">+765% · 1,071 customers</span></div>
     <div class="kpi"><span class="kname">Store sales ÷ ad spend</span><div class="row"><span class="to num">≈2.4x</span></div><span class="delta">Meta + Snapchat ≈ KWD 4.6K</span></div>
   </div>
   <div class="cols">
-    <div><h3>Challenge</h3><p>A Kuwaiti kunafa and baklava brand with two ad accounts on every platform and roughly SAR 1.3M spent on Meta since 2024. Orders close on the brand's Zyda ordering site and on WhatsApp, so ad‑platform ROAS understates the result. The job was to make Ramadan, the biggest season of the year, pay back in real store sales.</p></div>
+    <div><h3>Challenge</h3><p>A Kuwaiti kunafa and baklava brand with two ad accounts on every platform. Orders close on the brand's Zyda ordering site and on WhatsApp, so ad‑platform ROAS understates the result. The job was to make Ramadan, the biggest season of the year, pay back in real store sales.</p></div>
     <div><h3>Strategy</h3><ul>
       <li>Dedicated Ramadan sales campaigns launched a day before Ramadan, plus a "winners" campaign for the best ads.</li>
       <li>Product‑led creatives (kunafa) and new influencer content tested on ABO.</li>
@@ -446,7 +535,7 @@ footer .contact{font-family:var(--display);font-stretch:85%;font-weight:700;font
     </ul></div>
     <div><h3>Results (18 Feb – 19 Mar 2026)</h3><ul>
       <li class="num">Zyda: KWD 10,841 net sales · 1,176 orders</li>
-      <li class="num">Meta: 399 purchases · cost per purchase down 19% (SAR 158 → 128)</li>
+      <li class="num">Meta: 399 purchases at SAR 128 each</li>
       <li class="num">Meta "Winner Ramadan" campaign: 1.96x ROAS</li>
       <li class="num">Snapchat: 2.34x ROAS · 87 purchases · 498 add‑to‑carts</li>
     </ul></div>
@@ -461,13 +550,13 @@ footer .contact{font-family:var(--display);font-stretch:85%;font-weight:700;font
   <div class="ba">
     <div class="kpi"><span class="kname">Store sales (Zyda)</span><div class="row"><span class="from num">KWD 22.9K</span><span class="arrow">→</span><span class="to num">KWD 47.0K</span></div><span class="delta">Month before vs Ramadan · +105% · 4,899 orders</span></div>
     <div class="kpi"><span class="kname">Ad budget managed</span><div class="row"><span class="to num">≈SAR 287K</span></div><span class="delta">30 days · Meta, TikTok, Snapchat, Google</span></div>
-    <div class="kpi"><span class="kname">Meta cost per purchase</span><div class="row"><span class="from num">SAR 130</span><span class="arrow">→</span><span class="to num">SAR 96</span></div><span class="delta">Rest of 2024 vs Ramadan · 2,045 purchases</span></div>
+    <div class="kpi"><span class="kname">Meta cost per purchase</span><div class="row"><span class="to num">SAR 96</span></div><span class="delta">Two accounts · 2,045 purchases</span></div>
   </div>
   <div class="evidence">
     <figure><img src="antep_zyda_ram24.jpg" alt="Zyda sales analytics, Antepkw, 11 March to 9 April 2024: KWD 47,025 net sales, up 105%; 4,899 orders, up 99%" loading="lazy"><figcaption>Zyda · Ramadan 2024 · KWD 47,025 · +105%</figcaption></figure>
     <figure><img src="antep_meta1_ram24.jpg" alt="Meta Ads Manager, ANTEP - SAR account, 11 March to 9 April 2024: SAR 109,134.04 spent, SAR 159,870.61 purchase value, 1.46 ROAS, 1,246 purchases" loading="lazy"><figcaption>Meta · account 1 · 1.46x · 1,246 purchases</figcaption></figure>
     <figure><img src="antep_meta2_ram24.jpg" alt="Meta Ads Manager, Antep Sar account, 11 March to 9 April 2024: SAR 88,125.81 spent, SAR 106,335.30 purchase value, 1.21 ROAS, 799 purchases" loading="lazy"><figcaption>Meta · account 2 · 1.21x · 799 purchases</figcaption></figure>
-    <figure><img src="antep_tt_ram24.jpg" alt="TikTok Ads Manager, Antep, 11 March to 9 April 2024: total of 74 campaigns, SAR 25,641.31 spend" loading="lazy"><figcaption>TikTok · 462 conversions · SAR 55.50 each</figcaption></figure>
+    <figure><img src="antep_tt_ram24.jpg" alt="TikTok Ads Manager, Antep, 11 March to 9 April 2024: total of 74 campaigns, SAR 25,641.31 spend" loading="lazy"><figcaption>TikTok · SAR 25,641 spend · 74 campaigns</figcaption></figure>
     <figure><img src="antep_google_ram24.jpg" alt="Google Ads, Antep, 11 March to 9 April 2024: 809.11 conversions, up 362.12; 702,103 impressions; SAR 16,377.75 cost" loading="lazy"><figcaption>Google Ads · 809 conversions · +81%</figcaption></figure>
     <figure><img src="antep_snap_ram24.jpg" alt="Snapchat Ads Manager, Antep, 11 March to 9 April 2024: $12,674.36 spent, 16,052 clicks, 3,198,563 impressions" loading="lazy"><figcaption>Snapchat · $12,674 spend · 3.2M impressions</figcaption></figure>
   </div>
@@ -500,7 +589,7 @@ footer .contact{font-family:var(--display);font-stretch:85%;font-weight:700;font
     </ul></div>
     <div><h3>Results (Feb – Mar 2026)</h3><ul>
       <li class="num">Yamish campaign: 20.93x ROAS · EGP 491.9K from EGP 23.5K</li>
-      <li class="num">Nuts campaigns: 9.4x – 9.6x ROAS</li>
+      <li class="num">Nuts campaigns: 9.3x – 9.6x ROAS</li>
       <li class="num">25.1K content views → 3,537 add‑to‑carts → 1,693 checkouts</li>
       <li class="num">Store sessions 25.9K · store sales ≈19.8x Meta spend</li>
     </ul></div>
@@ -521,16 +610,16 @@ footer .contact{font-family:var(--display);font-stretch:85%;font-weight:700;font
       <div class="tags"><span>Kuwait</span><span>Cosmetics &amp; hair care · WordPress / WooCommerce</span><span>Meta Ads · website + WhatsApp</span><span>2025 – 2026</span></div>
     </div>
   </div>
-  <p class="headline">Took a new WordPress store to <em>KWD 42K</em> in sales and <em>1,600+</em> orders in its first 15 months, at about <em>4.2x</em> store sales to ad spend.</p>
+  <p class="headline">Grew a new WordPress store to <em>KWD 27K</em> in sales in ten months of 2026, <em>up 244%</em> on the same period of 2025.</p>
   <div class="ba">
-    <div class="kpi"><span class="kname">Store sales (WooCommerce)</span><div class="row"><span class="to num">KWD 42.3K</span></div><span class="delta">May 2025 – Oct 2026 · 1,619 orders</span></div>
-    <div class="kpi"><span class="kname">Net sales, Jan – Oct 2026</span><div class="row"><span class="to num">KWD 27.0K</span></div><span class="delta">1,040 orders · 1,157 items sold</span></div>
-    <div class="kpi"><span class="kname">Store sales ÷ Meta spend</span><div class="row"><span class="to num">≈4.2x</span></div><span class="delta">All Meta spend ≈ KWD 10.1K ($32.8K)</span></div>
+    <div class="kpi"><span class="kname">Net sales (WooCommerce)</span><div class="row"><span class="from num">KWD 7.8K</span><span class="arrow">→</span><span class="to num">KWD 27.0K</span></div><span class="delta">Jan – Oct 2025 vs 2026 · +244%</span></div>
+    <div class="kpi"><span class="kname">Orders, Jan – Oct 2026</span><div class="row"><span class="to num">1,040</span></div><span class="delta">1,157 items sold</span></div>
+    <div class="kpi"><span class="kname">Store sales ÷ Meta spend</span><div class="row"><span class="to num">≈3.7x</span></div><span class="delta">2026 Meta spend $23.5K ≈ KWD 7.2K</span></div>
   </div>
   <div class="ba">
-    <div class="kpi"><span class="kname">Website purchases</span><div class="row"><span class="from num">83</span><span class="arrow">→</span><span class="to num">375</span></div><span class="delta">2025 vs 2026 · $34.7K revenue at 3.10x</span></div>
-    <div class="kpi"><span class="kname">WhatsApp conversations</span><div class="row"><span class="from num">2,078</span><span class="arrow">→</span><span class="to num">4,251</span></div><span class="delta">2025 vs 2026 · +105%</span></div>
-    <div class="kpi"><span class="kname">Cost per conversation</span><div class="row"><span class="from num">$3.64</span><span class="arrow">→</span><span class="to num">$2.89</span></div><span class="delta">−21% · best offer at $1.46</span></div>
+    <div class="kpi"><span class="kname">Website purchases, 2026</span><div class="row"><span class="to num">375</span></div><span class="delta">$34.7K revenue at 3.10x ROAS</span></div>
+    <div class="kpi"><span class="kname">WhatsApp conversations, 2026</span><div class="row"><span class="to num">4,251</span></div><span class="delta">$2.89 per conversation</span></div>
+    <div class="kpi"><span class="kname">Best offer</span><div class="row"><span class="to num">$1.46</span></div><span class="delta">per WhatsApp conversation</span></div>
   </div>
   <div class="cols">
     <div><h3>Challenge</h3><p>A Kuwaiti cosmetics brand, best known for its hair concealer, newly launched on WordPress and selling through two routes: checkout on the website and orders over WhatsApp. Each route needed its own account, objective and budget, so website sales could scale without starving the chat orders.</p></div>
@@ -619,37 +708,36 @@ footer .contact{font-family:var(--display);font-stretch:85%;font-weight:700;font
       <div class="tags"><span>Saudi Arabia</span><span>Investment services · lead gen</span><span>Meta Ads · WhatsApp</span><span>Aug 2025 – Nov 2026</span><span>SAR</span></div>
     </div>
   </div>
-  <p class="headline">Same season, one year later: <em>15% more</em> WhatsApp leads on <em>18% less</em> budget, and the cost of a lead down 29%.</p>
+  <p class="headline">Over <em>10,000</em> WhatsApp leads for a Saudi investment firm at <em>SAR 5.59</em> each, with the cost of a lead down <em>16%</em> year on year.</p>
   <div class="ba">
-    <div class="kpi"><span class="kname">Cost per WhatsApp conversation</span><div class="row"><span class="from num">SAR 7.37</span><span class="arrow">→</span><span class="to num">SAR 5.25</span></div><span class="delta">1 Aug – 5 Nov · 2025 vs 2026 · −29%</span></div>
-    <div class="kpi"><span class="kname">Conversations started</span><div class="row"><span class="from num">2,271</span><span class="arrow">→</span><span class="to num">2,617</span></div><span class="delta">+15% on SAR 13.7K instead of SAR 16.7K</span></div>
+    <div class="kpi"><span class="kname">Cost per WhatsApp conversation</span><div class="row"><span class="from num">SAR 6.28</span><span class="arrow">→</span><span class="to num">SAR 5.26</span></div><span class="delta">1 Aug – 5 Nov · 2025 vs 2026 · −16%</span></div>
+    <div class="kpi"><span class="kname">Conversations started</span><div class="row"><span class="to num">10,095</span></div><span class="delta">Aug 2025 – Dec 2026 · SAR 56.4K spend</span></div>
     <div class="kpi"><span class="kname">Best month</span><div class="row"><span class="to num">SAR 4.09</span></div><span class="delta">826 conversations · August 2026 relaunch</span></div>
   </div>
   <div class="cols">
-    <div><h3>Challenge</h3><p>A Saudi investment services company that closes deals through WhatsApp. The first season (Aug 2025 – Feb 2026) ran one-off campaigns per creative and per occasion, with the cost of a conversation swinging between SAR 5 and SAR 10.5 from month to month.</p></div>
+    <div><h3>Challenge</h3><p>A Saudi investment services company that closes deals through WhatsApp. The first season (Aug 2025 – Feb 2026) ran one-off campaigns per creative and per occasion, with the cost of a conversation swinging between SAR 4.4 and SAR 8.9 from month to month.</p></div>
     <div><h3>Strategy</h3><ul>
-      <li>Paused spend in the off-season (March – June) instead of buying expensive leads.</li>
+      <li>Paused spend in the off-season (March – July) instead of buying expensive leads.</li>
       <li>Relaunched in August with one always-on messages campaign carrying 70% of spend, instead of a new campaign for every creative.</li>
       <li>Added a separate occasion campaign for Saudi National Day.</li>
     </ul></div>
     <div><h3>Results</h3><ul>
-      <li class="num">6,813 WhatsApp conversations in total at SAR 6.86</li>
+      <li class="num">10,095 WhatsApp conversations in total at SAR 5.59</li>
       <li class="num">Main 2026 campaign: 2,018 conversations at SAR 4.86</li>
       <li class="num">August 2026: SAR 4.09 per conversation, the account's lowest</li>
-      <li class="num">2026 to date: 3,708 conversations at SAR 6.03 vs SAR 7.86 in 2025</li>
+      <li class="num">Same season 2026 vs 2025: SAR 5.26 vs SAR 6.28 per conversation</li>
     </ul></div>
   </div>
   <div class="chart">
     <div class="cap"><b>Cost per WhatsApp conversation by month (SAR)</b><span>Lower is better · conversations under each month · paused Mar – Jul 2026 · Meta Ads Manager</span></div>
     <div class="scroll" id="chart-woi"></div>
   </div>
-  <div class="evidence">
-    <figure><img src="woi_2025.jpg" alt="Meta Ads Manager, World Of Investment, 1 August to 5 November 2025: SAR 16,746.46 spent, 2,271 messaging conversations at SAR 7.37" loading="lazy"><figcaption>Before · 1 Aug – 5 Nov 2025 · 2,271 conversations at SAR 7.37</figcaption></figure>
-    <figure><img src="woi_2026.jpg" alt="Meta Ads Manager, World Of Investment, 1 August to 5 November 2026: SAR 13,739.27 spent, 2,617 messaging conversations at SAR 5.25" loading="lazy"><figcaption>After · 1 Aug – 5 Nov 2026 · 2,617 conversations at SAR 5.25</figcaption></figure>
+  <div class="evidence one">
+    <figure><img src="woi_2026.jpg" alt="Meta Ads Manager, World Of Investment, 1 August to 5 November 2026: SAR 13,739.27 spent, 2,617 messaging conversations at SAR 5.25" loading="lazy"><figcaption>1 Aug – 5 Nov 2026 · 2,617 conversations at SAR 5.25</figcaption></figure>
   </div>
 </article>
 
-<footer>
+<footer id="contact">
   <div class="eyebrow">Available for in‑house and agency roles across the GCC</div>
   <div class="contact">Mahmoud Abdel-Aal</div>
   <div>Performance Media Buyer · Cairo, open to relocation</div>
@@ -660,7 +748,7 @@ footer .contact{font-family:var(--display);font-stretch:85%;font-weight:700;font
     <a href="tel:+201091789198" class="num">+20 109 178 9198</a>
     <a href="https://wa.me/201091789198" target="_blank" rel="noopener">WhatsApp me</a>
   </div>
-  <p class="note">All figures are Meta‑attributed purchase value and purchases as reported in Meta Ads Manager (default attribution), shown in each account's own currency. Monthly chart values are taken from Ads Manager month ranges.</p>
+  <p class="note">Sources: ad results come from each platform's own reporting (Meta Ads Manager at its default attribution, Snapchat, TikTok and Google Ads); store sales come from Shopify, WooCommerce, Zyda or the brand's ordering system; WhatsApp order figures come from the brand's lead log. Each figure is shown in its account's own currency, and store‑to‑ad ratios that mix currencies are approximate. Figures were last checked on 9 December 2026.</p>
 </footer>
 </div>
 
@@ -694,12 +782,12 @@ footer .contact{font-family:var(--display);font-stretch:85%;font-weight:700;font
     s+='</svg>'; el.innerHTML=s;
   }
   draw('chart-woi',[
-    {m:'Aug 25',r:8.92,s:'532'},{m:'Sep',r:8.65,s:'651'},{m:'Oct',r:5.41,s:'1,012'},{m:'Nov',r:10.51,s:'386'},{m:'Dec',r:8.58,s:'524'},
-    {m:'Jan 26',r:7.16,s:'683'},{m:'Feb',r:8.88,s:'398'},{m:'Aug',r:4.09,s:'826'},{m:'Sep',r:5.10,s:'841'},{m:'Oct',r:6.54,s:'841'}],{max:12,unit:'',low:true,label:'World of Investment monthly cost per WhatsApp conversation in SAR, lowest 4.09 in August 2026'});
+    {m:'Aug 25',r:8.92,s:'532'},{m:'Sep',r:8.65,s:'651'},{m:'Oct',r:4.40,s:'1,426'},{m:'Nov',r:5.11,s:'1,184'},{m:'Dec',r:4.59,s:'1,432'},
+    {m:'Jan 26',r:7.16,s:'683'},{m:'Feb',r:8.88,s:'398'},{m:'Aug',r:4.09,s:'826'},{m:'Sep',r:5.10,s:'841'},{m:'Oct',r:6.54,s:'841'},{m:'Nov',r:4.77,s:'998'}],{max:10,unit:'',low:true,label:'World of Investment monthly cost per WhatsApp conversation in SAR, lowest 4.09 in August 2026'});
   draw('chart-mahashi',[
-    {m:'Jan',r:2.75,s:'$2.7K'},{m:'Feb',r:3.41,s:'$17.4K'},{m:'Mar',r:4.10,s:'$14.1K'},{m:'Apr',r:3.41,s:'$5.6K'},
-    {m:'May',r:4.14,s:'$16.6K'},{m:'Jun',r:4.46,s:'$24.3K'},{m:'Jul',r:3.22,s:'$17.6K'},{m:'Aug',r:4.33,s:'$11.8K'},
-    {m:'Sep',r:4.67,s:'$10.3K'},{m:'Oct',r:5.11,s:'$9.6K'}],{max:6,label:'Mahashi Station monthly ROAS 2026, from 2.75 in January to 5.11 in October'});
+    {m:'Jan',r:2.71,s:'$2.8K'},{m:'Feb',r:3.42,s:'$17.7K'},{m:'Mar',r:4.09,s:'$14.4K'},{m:'Apr',r:3.37,s:'$5.8K'},
+    {m:'May',r:4.05,s:'$17.3K'},{m:'Jun',r:4.46,s:'$24.3K'},{m:'Jul',r:3.19,s:'$17.9K'},{m:'Aug',r:4.27,s:'$12.1K'},
+    {m:'Sep',r:4.74,s:'$10.7K'},{m:'Oct',r:5.11,s:'$9.6K'},{m:'Nov',r:3.46,s:'$9.0K'}],{max:6,label:'Mahashi Station monthly ROAS 2026, from 2.71 in January to 5.11 in October'});
   draw('chart-ghaya-store',[
     {m:'Sep 25',r:3.87,s:'156'},{m:'Oct',r:3.28,s:'128'},{m:'Nov',r:3.03,s:'121'},{m:'Dec',r:2.93,s:'121'},{m:'Jan 26',r:4.13,s:'168'},
     {m:'Feb',r:2.85,s:'114'},{m:'Mar',r:2.90,s:'107'},{m:'Apr',r:3.13,s:'122'},{m:'May',r:3.37,s:'116'},{m:'Jun',r:2.88,s:'107'},
@@ -713,3 +801,5 @@ footer .contact{font-family:var(--display);font-stretch:85%;font-weight:700;font
     {m:'Sep',r:4.58,s:'16.2K'}],{max:6,label:'Verona Choco monthly ROAS 2025, from 2.01 in January to a 5.33 peak in June'});
 })();
 </script>
+</body>
+</html>
