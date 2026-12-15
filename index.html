@@ -60,6 +60,13 @@ header.hero{padding-block:56px 40px;border-bottom:1px solid var(--rule);display:
 .board .big{font-family:var(--display);font-weight:800;font-stretch:70%;font-size:clamp(34px,5vw,52px);line-height:1;color:var(--gain)}
 .board .lbl{font-size:13px;color:var(--muted);line-height:1.4}
 @media (max-width:760px){.board{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.track{display:grid;gap:10px;margin-top:4px}
+.track .tiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule)}
+.track .tiles div{background:var(--sheet);padding:18px 16px 16px;display:grid;gap:4px;align-content:start}
+.track .big{font-family:var(--display);font-weight:800;font-stretch:70%;font-size:clamp(32px,4.6vw,48px);line-height:1;color:var(--ink)}
+.track .lbl{font-size:13px;color:var(--muted);line-height:1.4}
+.track .note{font-size:12px;color:var(--muted);margin:0}
+@media (max-width:860px){.track .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.track .tiles div:last-child{grid-column:1/-1}}
 
 .who{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center}
 .me{width:clamp(96px,14vw,150px);aspect-ratio:1;max-width:100%;border-radius:50%;object-fit:cover;border:3px solid var(--sheet);box-shadow:0 0 0 1px var(--rule)}
@@ -194,11 +201,22 @@ section.block p{margin:0 0 12px;max-width:66ch}
       <div class="links"><a href="https://www.linkedin.com/in/mahmoud-abdel-aal-51a70a199" target="_blank" rel="noopener">LinkedIn</a><a href="https://wa.me/201091789198" target="_blank" rel="noopener">WhatsApp</a><span class="email num">mahmoudtaleb5200@gmail.com</span><span class="email num">+20 109 178 9198</span></div>
     </div>
   </div>
-  <p class="lede">I run paid media for e‑commerce and lead‑generation brands in Kuwait, Saudi Arabia, the UAE, Qatar and Egypt. My work is structured creative testing, clean account structure and disciplined budget scaling, judged on revenue, ROAS and cost per order or lead. Every number below has the ad‑platform or store screenshot behind it.</p>
+  <p class="lede">I run paid media for e‑commerce and lead‑generation brands in Kuwait, Saudi Arabia, the UAE, Qatar and Egypt. My work is structured creative testing, clean account structure and disciplined budget scaling, judged on revenue, ROAS and cost per order or lead. Every case‑study number below has the ad‑platform or store screenshot behind it.</p>
   <div class="cta">
     <a class="btn primary" href="https://wa.me/201091789198" target="_blank" rel="noopener">Message me on WhatsApp</a>
     <a class="btn" href="mailto:mahmoudtaleb5200@gmail.com">Email me</a>
     <a class="btn" href="https://www.linkedin.com/in/mahmoud-abdel-aal-51a70a199" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+  <div class="track">
+    <div class="eyebrow">Career track record</div>
+    <div class="tiles">
+      <div><span class="big num">$850K+</span><span class="lbl">Ad spend managed across Meta, Google, TikTok and Snapchat</span></div>
+      <div><span class="big num">$2.5M+</span><span class="lbl">Sales generated from paid media</span></div>
+      <div><span class="big num">150K+</span><span class="lbl">Orders driven</span></div>
+      <div><span class="big num">Up to 15x</span><span class="lbl">ROAS, depending on market and industry</span></div>
+      <div><span class="big num">50+</span><span class="lbl">Brands managed</span></div>
+    </div>
+    <p class="note">Career totals across all clients. The case studies below show selected results with the screenshots behind them.</p>
   </div>
   <div class="meta">
     <span><b>Markets</b> Kuwait · Saudi Arabia · UAE · Qatar · Egypt</span>
